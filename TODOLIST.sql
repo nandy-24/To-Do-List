@@ -1,0 +1,8 @@
+CREATE IF NOT EXISTS DATABASE todolist;
+USE todolist;
+
+CREATE TABLE IF NOT EXISTS tasks (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    task VARCHAR(255) NOT NULL,
+    status VARCHAR(20) DEFAULT 'Pending'
+);
